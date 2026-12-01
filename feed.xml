@@ -23,6 +23,54 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Grim Brief — Monday, November 30, 2026 (Public)</title>
+      <description>Anthropic's MCP servers ship their own playbooks to Claude, app builder Rocket gives users a December export deadline, Sierra raises one point seven five billion dollars, and authors sharpen their copyright case against Nvidia.
+
+AI Generated</description>
+      <pubDate>Mon, 30 Nov 2026 13:51:51 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1386220001233313/95178f7a-9eb6-4e22-b8b3-580826012077/ep-163387da-da75-4c62-abd6-e0ec2c02af22.mp3" length="3882366" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-163387da-da75-4c62-abd6-e0ec2c02af22</guid>
+      <itunes:duration>8:02</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Grim Brief — Monday, November 30, 2026</title>
+      <description>Google reverses Antigravity's four-times quota charge for custom agents, a two billion record credential pile surfaces online, and Cyber Monday tops fifteen billion dollars while Allen County audits its election and Ohio deer gun season opens.
+
+AI Generated</description>
+      <pubDate>Mon, 30 Nov 2026 12:51:20 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1386220001233313/95178f7a-9eb6-4e22-b8b3-580826012077/ep-ba570b12-9c8b-4aee-9dac-efe775694369.mp3" length="4916862" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-ba570b12-9c8b-4aee-9dac-efe775694369</guid>
+      <itunes:duration>10:12</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Grim Brief — Sunday, November 29, 2026</title>
+      <description>The first controlled test shrinks the Claude sabotage claim to a cost effect, five poisoned local model files hide malware on Hugging Face, Gmail's Send As deadline nears, and Lima lands federal funding for five new police officers.
+
+AI Generated</description>
+      <pubDate>Sun, 29 Nov 2026 12:51:28 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1386220001233313/95178f7a-9eb6-4e22-b8b3-580826012077/ep-40afd6a0-df77-40d6-86a8-5eff73f858cf.mp3" length="4576254" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-40afd6a0-df77-40d6-86a8-5eff73f858cf</guid>
+      <itunes:duration>9:29</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Grim Brief — Saturday, November 28, 2026</title>
+      <description>Anthropic answers claims that Claude sabotaged research, Black Friday spending and stocks finish a record week, and downtown Lima lands a four point one million dollar cleanup grant.
+
+AI Generated</description>
+      <pubDate>Sat, 28 Nov 2026 12:50:14 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1386220001233313/95178f7a-9eb6-4e22-b8b3-580826012077/ep-04cb01af-e670-4eee-845b-d0ae297d1517.mp3" length="3933630" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-04cb01af-e670-4eee-845b-d0ae297d1517</guid>
+      <itunes:duration>8:09</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>The Grim Brief — Friday, November 27, 2026 (Public)</title>
       <description>DeepMind's agents now run Gemini experiments with part of the lab's own compute, OpenAI corrects a GPT-6.2 billing error that tightens usage limits, and Canada puts a billion dollars behind AI computing power.
 
