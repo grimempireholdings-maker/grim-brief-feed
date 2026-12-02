@@ -23,6 +23,18 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Grim Brief — Tuesday, December 1, 2026 (Public)</title>
+      <description>Anthropic delays its next frontier model and asks Congress to pace the industry, AWS rebuilds Amplify around coding agents, and Lima lands a four point one million dollar grant to revive Memorial Hall.
+
+AI Generated</description>
+      <pubDate>Tue, 01 Dec 2026 12:51:12 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1386220001233313/95178f7a-9eb6-4e22-b8b3-580826012077/ep-3015798a-025d-4d8c-bef6-1124f6afc376.mp3" length="4322046" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-3015798a-025d-4d8c-bef6-1124f6afc376</guid>
+      <itunes:duration>8:57</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>The Grim Brief — Monday, November 30, 2026 (Public)</title>
       <description>Anthropic's MCP servers ship their own playbooks to Claude, app builder Rocket gives users a December export deadline, Sierra raises one point seven five billion dollars, and authors sharpen their copyright case against Nvidia.
 
