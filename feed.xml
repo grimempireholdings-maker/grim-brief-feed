@@ -23,6 +23,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Grim Brief — Thursday, December 3, 2026 (Public)</title>
+      <description>Google's Gemini 4 Live voice models cut reply latency, OpenAI and SpaceX keep GPT-6 inside Grok Build, the NSA pushes post-quantum migration without a panic, and ADP sets up Friday's jobs report.
+
+AI Generated</description>
+      <pubDate>Thu, 03 Dec 2026 12:47:54 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1386220001233313/95178f7a-9eb6-4e22-b8b3-580826012077/ep-e6ec7fa0-f4fb-420e-b326-fcc0080a051f.mp3" length="9044094" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-e6ec7fa0-f4fb-420e-b326-fcc0080a051f</guid>
+      <itunes:duration>9:24</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Grim Brief — Wednesday, December 2, 2026 (Public)</title>
+      <description>Amazon ships Ergo, its first open-weight coding model, a support-agent startup loses its main Claude model at peak season, and hot labor data pushes the ten-year Treasury back above five percent.
+
+AI Generated</description>
+      <pubDate>Wed, 02 Dec 2026 12:47:21 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1386220001233313/95178f7a-9eb6-4e22-b8b3-580826012077/ep-33b8afaa-0889-4956-84dd-b76bc1086539.mp3" length="8766462" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-33b8afaa-0889-4956-84dd-b76bc1086539</guid>
+      <itunes:duration>9:06</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>The Grim Brief — Tuesday, December 1, 2026 (Public)</title>
       <description>Anthropic delays its next frontier model and asks Congress to pace the industry, AWS rebuilds Amplify around coding agents, and Lima lands a four point one million dollar grant to revive Memorial Hall.
 
