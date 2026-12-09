@@ -23,6 +23,18 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Grim Brief — Tuesday, December 8, 2026 (Public)</title>
+      <description>GitHub's Copilot Fusion tops the coding-agent index at a third of Claude Code's cost, Microsoft's Freehand strips an agent to one bash tool, and Wapakoneta hosts today's open house for the proposed Project Apollo data center.
+
+AI Generated</description>
+      <pubDate>Tue, 08 Dec 2026 12:46:35 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1386220001233313/95178f7a-9eb6-4e22-b8b3-580826012077/ep-2828b681-6473-4104-9a84-0fd9c70dd101.mp3" length="9078654" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-2828b681-6473-4104-9a84-0fd9c70dd101</guid>
+      <itunes:duration>9:26</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>The Grim Brief — Monday, December 7, 2026 (Public)</title>
       <description>Amazon's cheap new Ergo coding model, OpenAI's filesystem for agent tools, and Salesforce's open voice model lead a week that also brings the Fed decision, the inflation print, a Friday funding deadline, and a measles case in Allen County.
 
