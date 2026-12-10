@@ -23,6 +23,18 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Grim Brief — Wednesday, December 9, 2026 (Public)</title>
+      <description>Anthropic says most agent scaffolding is now a token tax and ships an audit to cut it, a maximum-severity LiteLLM flaw needs a stack check, and the Fed decides at two o'clock with Broadcom reporting tonight.
+
+AI Generated</description>
+      <pubDate>Wed, 09 Dec 2026 12:46:43 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1386220001233313/95178f7a-9eb6-4e22-b8b3-580826012077/ep-f8c8c682-ebad-469d-9c2e-1356c5a57084.mp3" length="11664510" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-f8c8c682-ebad-469d-9c2e-1356c5a57084</guid>
+      <itunes:duration>12:07</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>The Grim Brief — Tuesday, December 8, 2026 (Public)</title>
       <description>GitHub's Copilot Fusion tops the coding-agent index at a third of Claude Code's cost, Microsoft's Freehand strips an agent to one bash tool, and Wapakoneta hosts today's open house for the proposed Project Apollo data center.
 
