@@ -23,6 +23,18 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Grim Brief — Thursday, December 10, 2026 (Public)</title>
+      <description>The Fed hikes to four to four and a quarter percent and signals more in twenty twenty-seven, Broadcom beats its own A I guidance, and Google opens Gemini four to outside coding agents including Hermes.
+
+AI Generated</description>
+      <pubDate>Thu, 10 Dec 2026 12:46:13 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1386220001233313/95178f7a-9eb6-4e22-b8b3-580826012077/ep-93b5192a-7a1f-46e2-86cc-f385ca2c04bf.mp3" length="10424190" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-93b5192a-7a1f-46e2-86cc-f385ca2c04bf</guid>
+      <itunes:duration>10:50</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>The Grim Brief — Wednesday, December 9, 2026 (Public)</title>
       <description>Anthropic says most agent scaffolding is now a token tax and ships an audit to cut it, a maximum-severity LiteLLM flaw needs a stack check, and the Fed decides at two o'clock with Broadcom reporting tonight.
 
